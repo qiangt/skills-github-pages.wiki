@@ -1,0 +1,1 @@
+the magic is just to add "# %%" at the top of the codes. VSCode will autonomatically detect you wanna run the script as jupyter notebook
